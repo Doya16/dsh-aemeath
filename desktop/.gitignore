@@ -24,3 +24,11 @@ connection-check.json
 
 update-check.json
 voice-log.txt
+/resources/voice-listener/mic-capture.exe
+/interface/
+/chat/
+!/extensions/voice/listener/vendor/pinyin-pro/dist/
+/tools/examples/.token-*
+
+# Installed 拓展功能 packages (ext_store.py) when the pet runs from the source tree
+/extension-packages/

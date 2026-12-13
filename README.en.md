@@ -54,6 +54,22 @@ After the pet has started once, the entry hides itself; manage it later under **
 
 Switch under **Settings → 桌面与声音 → 表情预设**. More packs: **Settings → 交互工作室 → GIF 素材 → 前往下载** opens [呜哇小站](https://emoji.wuwa.games/archives?character=爱弥斯); click **打包下载全部** on a pack's page, then **导入下载好的压缩包…** or drop the zips onto the window. Imports are grouped by artist → pack and kept when the plugin is updated or removed. The plugin never bundles or downloads the site's stickers itself; ask the site owner and the artists before redistributing them.
 
+## Optional features (off by default)
+
+**Settings → 拓展功能** lists the optional features, all off by default. They are not part of the program: each is a separate package, downloaded (and checked against the publisher's signature) only when you install it, and updated or removed on its own. Pick one to read its introduction, demo and developer document (in Chinese), install it, and adjust it on its 设置 tab. When a feature needs another one (the chat model needs the typing bar or voice commands), installing or switching it on asks before turning that one on too.
+
+| Feature | What it does | Document |
+| --- | --- | --- |
+| 语音指令 (voice commands) | Offline speech recognition on this computer: say 「爱弥斯，摸摸头」 and she reacts. Needs DeepSeek Harness installed and a 230 MB model download | [voice-commands.md](desktop/extensions/voice/docs/voice-commands.md) |
+| 外部程序接口 (external program interface) | A local WebSocket / HTTP API on 127.0.0.1: your own program (an LLM chat, GPT-SoVITS, a Claude Code hook…) can make her play audio, show subtitles and act, and receives what you say to her. Each program needs your approval on the pet the first time | [external-interface.md](desktop/extensions/interface/docs/external-interface.md) |
+| 打字输入框 (typing bar) | A text box under her that moves with her; what you type goes to the voice command table, the chat model or the external program interface | [chat-input.md](desktop/extensions/typing/docs/chat-input.md) |
+| 对话模型 (chat model) | With your own API key (DeepSeek, Gemini or any OpenAI-compatible endpoint) she answers what you type. The conversation is kept on this computer, separate from DeepSeek Harness sessions; usage is billed to your own account | [chat-model.md](desktop/extensions/chat_model/docs/chat-model.md) |
+
+## New beside her
+
+- **峰谷时刻 (peak hours)**: a small dot beside her, red while DeepSeek bills peak prices and green off-peak (half price); it can show 峰 / 谷 instead, and its place, colours and size are set in Settings → 桌面与声音 → 峰谷时刻 (on/off in the right-click menu).
+- **贴边探头**: the tucked pose at a screen edge has its own picture and line in the interaction studio; by default the mouse-hover ones.
+
 ## Credits
 
 Stickers: artists' work collected on [呜哇小站](https://emoji.wuwa.games/) — **鸭牌** by 春也Huruya, **雾雪** by 雾雪, **Stephen** by Stephen樽. Voice lines are Aemeath's character voice from *Wuthering Waves*. Characters, sticker images and original voices belong to their respective owners (*Wuthering Waves* © Kuro Games). This is an unofficial fan project, not affiliated with Kuro Games or 呜哇小站; stickers are for personal, non-commercial use only.
