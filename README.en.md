@@ -67,7 +67,7 @@ Switch under **Settings → 桌面与声音 → 表情预设**. More packs: **Se
 
 ## New beside her
 
-- **峰谷时刻 (peak hours)**: a small dot beside her, red while DeepSeek bills peak prices and green off-peak (half price); it can show 峰 / 谷 instead, and its place, colours and size are set in Settings → 桌面与声音 → 峰谷时刻 (on/off in the right-click menu).
+- **峰谷时刻 (peak hours)**: a small dot beside her with a countdown to the next price switch, red while DeepSeek bills peak prices and green off-peak (half price); it can show 峰 / 谷 instead, or sit at the left of the balance box (a click there switches the box between balance and countdown). Hover it for an explanation; set it up in Settings → 桌面与声音 → 峰谷时刻 (on/off in the right-click menu).
 - **贴边探头**: the tucked pose at a screen edge has its own picture and line in the interaction studio; by default the mouse-hover ones.
 
 ## Credits
