@@ -1,7 +1,7 @@
 {
   "version": "1.0.3",
-  "bytes": 195801533,
-  "sha256": "06cc093ea1abfe1701c1da934394a87ad24fff618d122f5426fe9b15ec8004c6",
+  "bytes": 195805607,
+  "sha256": "c1730186baafa643a530038c6c9d9dc559522abfdc479a8a8a1b332d792a2df6",
   "url": "https://github.com/Doya16/dsh-aemeath/releases/download/v1.0.3/Aemeath-Windows-v1.0.3.zip",
   "program": {
     "schema": 1,
@@ -11,21 +11,21 @@
     "bridge_protocol": 1,
     "patch": {
       "name": "Aemeath-Program-Update-v1.0.3.zip",
-      "bytes": 125170423,
-      "sha256": "ca6e6943ef7f3d8707d2d94d0c6f78f6d0b306f66fa405a0379cd98e4084c961"
+      "bytes": 125173945,
+      "sha256": "2de07fcea1a568a4c4fce1e97083a4a37f5f30ee162f1c474dce365f13595987"
     },
     "files": {
       "\u7231\u5f25\u65afDeepSeek\u684c\u5ba0\u542f\u52a8.exe": {
-        "bytes": 8594465,
-        "sha256": "a847295a1264ed660384ab658d3e39310bf5ff0f181be8e051d08cac590765ac"
+        "bytes": 8593853,
+        "sha256": "26172384a34214f02bf438883979e7a87629b5ddd54dc1931cdfaf940ebeef20"
       },
       "tools/aemeath-updater.exe": {
-        "bytes": 8601800,
-        "sha256": "00df90ff46644f68f091de83daeb2323b0806dff14851ebf8a5ba3fc59ab244e"
+        "bytes": 8602532,
+        "sha256": "f1ae69afeabfd586e3cb5656a5c1b979cbfd959a730c289ca62dfd0d743277c3"
       },
       "BUILD_INFO.json": {
         "bytes": 464,
-        "sha256": "af76723a0d2d628767f26d406c97bc7afc3933da1d774a879566cedce08952ad"
+        "sha256": "933c7f5fcbe85209cd01c1c44710e2de47a946d5e4e3e0e29326e07d138464a8"
       },
       "resources/emoji-index.json": {
         "bytes": 353307,
@@ -52,12 +52,12 @@
         "sha256": "2a63c3eabe65c13012185e658d899e639a82eb371fd0cb65cb33175e095a7f91"
       },
       ".programs/1.0.3/\u7231\u5f25\u65afDeepSeek\u684c\u5ba0\u542f\u52a8.exe": {
-        "bytes": 5834412,
-        "sha256": "ced5a4c5ee6f46f008dbe9d217df8484961cefbde416b3a5097edb75a12f330e"
+        "bytes": 5834489,
+        "sha256": "029293ef5b2c7e7f57ec49598aee9eba6856570c40fe753c75855617356a4ee1"
       },
       ".programs/1.0.3/_internal/base_library.zip": {
         "bytes": 1333490,
-        "sha256": "a1644ab096a88c538067af2cfd15e9db341c01fd00067dd7bc00d02229bae19b"
+        "sha256": "378a6ae927ea37cf3e9f4f9c1c9d9c83b3ceccc7f3d60d8651e46eb8a493c8a5"
       },
       ".programs/1.0.3/_internal/libcrypto-3-x64.dll": {
         "bytes": 8003376,
@@ -1172,8 +1172,8 @@
         "sha256": "b4d62f580518f333dc283ad937878edb32601c0785873be8f78116cea0aee3c2"
       },
       "aemeath_pet/config_io.py": {
-        "bytes": 10097,
-        "sha256": "3a46f9fc50e091d759cd1737db19e2ae246cc86c3d1509e9c6586ece9296070e"
+        "bytes": 10338,
+        "sha256": "4080450afedac4dc68bc1f4b56b4681bec2dd9ddacfd0c34c882a96ee28d10eb"
       },
       "aemeath_pet/control_guard.py": {
         "bytes": 853,
@@ -1390,6 +1390,22 @@
       "aemeath_pet/__main__.py": {
         "bytes": 80,
         "sha256": "3693716284d02af54f8e65876b60da66c85827136ebd6da842849421778389ec"
+      },
+      "aemeath_pet/extension_docs/chat-input.md": {
+        "bytes": 1116,
+        "sha256": "95e25fc71608e2fc209302424269cff3bb98c9ea8b0ccf57ee267a4d80ccd653"
+      },
+      "aemeath_pet/extension_docs/chat-model.md": {
+        "bytes": 1406,
+        "sha256": "9350e4942266b19812827bab03d19f3232ff7dccf4517d6bf39c4539c1270761"
+      },
+      "aemeath_pet/extension_docs/external-interface.md": {
+        "bytes": 1230,
+        "sha256": "3cb6099867b11a029594b5d66821c62a8c3b03b8b0e050d0e5892715ed3a4561"
+      },
+      "aemeath_pet/extension_docs/voice-commands.md": {
+        "bytes": 1114,
+        "sha256": "e090a5141b73735ad4d0d999d39f92185a91f1edac3e239795477a3c365e2992"
       }
     }
   }
